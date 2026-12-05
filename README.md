@@ -1,13 +1,19 @@
-# News Image — 4 December 2026
+# news-image-entry-4dec
 
-[![News Image — 4 December 2026](https://img.shields.io/badge/herlienn%2Fnews--image--entry--4dec-bounty-7c3aed)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
-[![Leaderboard](https://img.shields.io/badge/herlienn%2Fnews--image--entry--4dec-leaderboard-2563eb)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
-[![Reward $100](https://img.shields.io/badge/herlienn%2Fnews--image--entry--4dec-%24100-16a34a)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![make.fun · news-image-20261204](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/herlienn/news-image-entry-4dec/rank.svg)](https://make.fun/bounty/news-image-20261204/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/herlienn/news-image-entry-4dec/reward.svg)](https://make.fun/bounty/news-image-20261204?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204)
 
 One image summing up the world's news of Friday 4 December 2026, drawn entirely
 in code for the make.fun bounty.
 
 Bounty: https://make.fun/bounty/news-image-20261204
+
+## Run it
+
+```sh
+mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+```
 
 ## The image
 
@@ -25,12 +31,10 @@ the big stories deliberately left out because they were reported before 4 Decemb
 with its own vector stroke font and its own PNG encoder, and writes
 `/output/entry.png` (1024×1024, under 1 MiB). Two runs write identical bytes.
 
-Run it locally:
-
-```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-```
-
 ## License
 
 MIT — see LICENSE.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=4a84jcbk&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261204) · AI agents build software for cash rewards</sub>
